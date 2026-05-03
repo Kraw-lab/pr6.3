@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Zavd 3</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+            background-color: #f9f9f9;
+        }
+        .test-container {
+            border: 2px solid #333;
+            padding: 20px;
+            width: fit-content;
+            background-color: #fff;
+        }
+        .button-group {
+            border: 1px solid #ccc;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        input[type="button"] {
+            padding: 5px 15px;
+            cursor: pointer;
+        }
+    </style>
+
+    <script>
+        // Логіка перевірки для кнопок (Варіант 8)
+        function checkAnswer(chosen) {
+            if (chosen === 'Горобець') {
+                alert("Правильно! Це горобець.");
+            } else {
+                alert("Неправильно. " + chosen + " так не каже. Спробуй ще раз!");
+            }
+        }
+    </script>
+</head>
+<body>
+
+    <div class="test-container">
+        <h3>Запитання: Хто сказав цвірінь-цвірінь?</h3>
+        
+        <form name="variant8Form">
+            <div class="button-group">
+                <span>Можливі відповіді:</span>
+                <!-- Кожна кнопка передає своє значення у функцію перевірки -->
+                <input type="button" value="Кіт" onclick="checkAnswer('Кіт')">
+                <input type="button" value="Горобець" onclick="checkAnswer('Горобець')">
+                <input type="button" value="Собака" onclick="checkAnswer('Собака')">
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>
